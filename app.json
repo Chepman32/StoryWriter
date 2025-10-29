@@ -1,0 +1,8 @@
+{
+  "name": "StoryWriter",
+  "displayName": "StoryWriter",
+  "description": "Offline long-form writing app for novels and screenplays",
+  "version": "1.0.0",
+  "bundleId": "com.storywriter.app",
+  "orientation": "portrait"
+}
